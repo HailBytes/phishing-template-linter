@@ -1,8 +1,7 @@
 name: CI + Auto Tag
 
 on:
-  push:
-    branches: [main]
+  workflow_dispatch: 
 
 # Queue (never run in parallel) so back-to-back pushes cannot race for the same tag.
 concurrency:
